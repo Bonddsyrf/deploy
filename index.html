@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bonshopp - Belanja Online Mudah</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navbar -->
+<nav class="bg-white shadow-lg">
+    <div class="max-w-6xl mx-auto px-4">
+        <div class="flex justify-between">
+            <div class="flex space-x-7">
+                <div>
+                    <a href="index.html" class="flex items-center py-4 px-2">
+                        <span class="font-semibold text-gray-500 text-lg">Bondshopp</span>
+                    </a>
+                </div>
+            </div>
+            
+            <!--  Login/Register  -->
+            <div class="hidden md:flex items-center space-x-3">
+                <!-- Tampilkan selalu di landing page -->
+                <div id="landing-auth-buttons" class="flex space-x-2">
+                    <a href="login.html" class="py-2 px-4 font-medium text-gray-600 rounded-lg hover:bg-green-100 transition duration-300 border border-gray-200">
+                        <i class="fas fa-sign-in-alt mr-2"></i> Login
+                    </a>
+                    <a href="register.html" class="py-2 px-4 font-medium text-white bg-green-500 rounded-lg hover:bg-green-600 transition duration-300 shadow-md">
+                        <i class="fas fa-user-plus mr-2"></i> Register
+                    </a>
+                </div>
+            </div>
+
+            <div class="md:hidden flex items-center">
+                <button class="outline-none mobile-menu-button">
+                    <i class="fas fa-bars text-gray-500"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- Mobile Menu  -->
+<div class="hidden mobile-menu bg-white shadow-lg">
+    <ul>
+        <li>
+            <a href="login.html" class="block px-4 py-3 text-gray-600 hover:bg-green-50">
+                <i class="fas fa-sign-in-alt mr-3"></i> Login
+            </a>
+        </li>
+        <li>
+            <a href="register.html" class="block px-4 py-3 text-gray-600 hover:bg-green-50">
+                <i class="fas fa-user-plus mr-3"></i> Register
+            </a>
+        </li>
+    </ul>
+</div>
+
+    <!-- welcome-->
+    <div class="bg-green-600 text-white py-20">
+        <div class="container mx-auto px-6">
+            <h1 class="text-4xl font-bold mb-2">Selamat Datang di Bonshopp</h1>
+            <h2 class="text-2xl mb-8">Temukan produk terbaik dengan harga terbaik</h2>
+            <a href="login.html" class="bg-white text-green-600 font-bold rounded-full py-3 px-8 shadow-lg uppercase tracking-wider hover:bg-gray-100 transition duration-300">Mulai Belajna</a>
+        </div>
+    </div>
+
+    <!-- fitur -->
+    <section class="container mx-auto px-6 py-12">
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-8">Kenapa Memilih Kami?</h2>
+        <div class="flex flex-col md:flex-row justify-between">
+            <div class="flex flex-col items-center mb-10 md:mb-0">
+                <div class="bg-green-100 p-4 rounded-full mb-4">
+                    <i class="fas fa-shipping-fast text-green-600 text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">Pengiriman Cepat</h3>
+                <p class="text-gray-600 text-center">Pengiriman ke seluruh Indonesia dengan cepat dan aman.</p>
+            </div>
+            <div class="flex flex-col items-center mb-10 md:mb-0">
+                <div class="bg-green-100 p-4 rounded-full mb-4">
+                    <i class="fa-solid fa-money-check"></i>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">100% Aman</h3>
+                <p class="text-gray-600 text-center">Transaksi aman dengan sistem pembayaran terpercaya.</p>
+            </div>
+            <div class="flex flex-col items-center">
+                <div class="bg-green-100 p-4 rounded-full mb-4">
+                    <i class="fa-solid fa-circle-check"></i>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">product berkualitas</h3>
+                <p class="text-gray-600 text-center">Kami hanya menyediakan produk-produk terbaik dari brand ternama dengan kualitas terjamin.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between">
+                <div class="mb-6 md:mb-0">
+                    <h3 class="text-xl font-semibold mb-4">Bonshopp</h3>
+                    <p class="text-gray-400">Toko online terpercaya dengan berbagai produk berkualitas untuk memenuhi kebutuhan Anda.</p>
+                </div>
+                <div class="grid grid-cols-2 gap-8 sm:grid-cols-3">
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Tautan Cepat</h4>
+                        <ul>
+                            <li class="mb-2"><a href="" class="text-gray-400 hover:text-white">Beranda</a></li>
+                            <li class="mb-2"><a href="" class="text-gray-400 hover:text-white">Produk</a></li>
+                            <li class="mb-2"><a href="" class="text-gray-400 hover:text-white">Login</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Kategori</h4>
+                        <ul>
+                            <li class="mb-2"><a href="" class="text-gray-400 hover:text-white">Elektronik 
+</a></li>
+                            <li class="mb-2"><a href="" class="text-gray-400 hover:text-white">Perhiasan</a></li>
+                            <li class="mb-2"><a href="" class="text-gray-400 hover:text-white">Pakaian pria</a></li>
+                            <li class="mb-2"><a href="" class="text-gray-400 hover:text-white">Pakaian Wanita</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Kontak</h4>
+                        <ul>
+                            <li class="mb-2"><a href="" class="text-gray-400 hover:text-white">Email: Info@Bonshopp.com.</a></li>
+                            <li class="mb-2"><a href="" class="text-gray-400 hover:text-white">Telepon:(+62)1234-5678</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; Info@Bonshopp.com.</p>
+            </div>
+        </div>
+    </footer>
+
+   <script src="scriptJS/fungsi.js"></script>
+    
+</body>
+</html>
